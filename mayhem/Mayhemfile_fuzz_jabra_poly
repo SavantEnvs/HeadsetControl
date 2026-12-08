@@ -1,0 +1,10 @@
+project: savantenvs/HeadsetControl
+target: fuzz_jabra_poly
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_jabra_poly/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_jabra_poly
+    libfuzzer: true
+    timeout: 5
