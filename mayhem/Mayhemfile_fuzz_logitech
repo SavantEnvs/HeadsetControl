@@ -1,0 +1,10 @@
+project: savantenvs/HeadsetControl
+target: fuzz_logitech
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_logitech/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_logitech
+    libfuzzer: true
+    timeout: 5
